@@ -1,9 +1,7 @@
 Welcome to the writing-samples wiki!
 
-This is space for plain text.
-# Heading 1
-| Name | Address | Mobile Number | 
---- | --- | ---
-| Vrishali | TommorrowLand | 999911110
-## Heading 2
-### Heading 3
+| Document Type | Address |  
+--- | --- 
+| First Cut Document | [ChromeBook Quick Start](https://github.com/vrishali-j/writing-samples/blob/main/HP%20Chromebook.docx
+| Functional Documentation Sample | [Chrome Browser](https://github.com/vrishali-j/writing-samples/blob/main/FunctionalDocSample.docx) 
+| Task Oriented Document | [Fun with JDoodle](https://github.com/vrishali-j/writing-samples/blob/main/TaskOrientedSample.docx)
