@@ -10,3 +10,8 @@
 | Task Oriented Document | [Fun with JDoodle](https://github.com/vrishali-j/writing-samples/blob/main/TaskOrientedSample.docx)
 
 [vrishali.javere@gmail.com](mailto:vrishali.javere@gmail.com)
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=whRfBwwYoYE">
+         <img src="https://img.youtube.com/vi/whRfBwwYoYE/0.jpg" style="width:100%;">
+      </a>
+</div>
