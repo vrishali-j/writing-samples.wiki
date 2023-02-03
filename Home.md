@@ -1,8 +1,10 @@
 # Table of Contents
 1. [Document Samples](#welcome-to-the-writing-samples-wiki)
-
+* 1 
+* 2
+> text for quote
 ### Welcome to the writing samples wiki!
-
+#### Below are the document samples types
 | Document Type | Address |  
 --- | --- 
 | First Cut Document | [ChromeBook Quick Start](https://github.com/vrishali-j/writing-samples/blob/main/HP%20Chromebook.docx)
