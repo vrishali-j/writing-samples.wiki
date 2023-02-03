@@ -1,4 +1,9 @@
-Welcome to the writing-samples wiki!
+# Table of Contents
+1. [Document Samples](#Welcome-to-the-writing-samples-wiki!)
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#my-topic-subtitle)
+
+# Welcome-to-the-writing-samples-wiki!
 
 | Document Type | Address |  
 --- | --- 
